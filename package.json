@@ -1,5 +1,5 @@
 {
-  "name": "hugo-bin",
+  "name": "hugo-bin-extended",
   "version": "0.169.1",
   "hugoVersion": "0.171.1",
   "description": "Binary wrapper for Hugo",
